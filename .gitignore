@@ -1,0 +1,25 @@
+node_modules
+dist
+.env*
+*.db
+*.json.backup
+*.enc
+*.png
+PRODUCT_REQUIREMENTS.md
+src/private.ts
+
+EVOLVE.apk*
+android/*.p12
+src/catalog.ts
+# Other documents and scripts sharing this Windows folder
+/*.py
+/*.pdf
+/*.docx
+/*_Pant_*.md
+*.p12
+*.jks
+*.keystore
+*.apk
+*.idsig
+*.backup
+*.pem

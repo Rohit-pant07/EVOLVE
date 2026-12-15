@@ -1,0 +1,14 @@
+## Version 1.1 · 13 December 2026
+
+Android is a signed local WebView package. Physical device installation, file picker transfers, native notification delivery and Android system behavior are unverified. There is no cross-device merge or background alarm service. Main milestones are largely manual, optional habit matching uses text and category rules, achievement evidence is derived from logs and titles may change when evidence is removed. Some message templates are library-only. Prior roadmap notes refer to the original release.
+
+# Limitations of this build
+
+- Single private browser profile. No authenticated cross-device sync, hosted deployment, background push, official account connections or AI providers. Backup restore replaces local data. Clearing browser storage can lose records. The local build includes personal defaults even after erasure.
+- The reminder scheduler runs while open and can be throttled. Notification click targets are sections. OS delivery, closed-app behavior and physical phone installation have not been verified.
+- The planner uses an available-minute budget. It checks explicit task overlaps in the editor. Travel, sleep and meals are excluded manually. Fixed start times are reminders and are not enforced as availability windows. Free Period uses the explicitly chosen window. Balancing moves whole flexible tasks after confirmation. Monthly repeats use 30 days. Partial sessions do not reduce mission estimates. Subtasks are text. The active timer is shared by focus and rest, so rest can appear in timed totals.
+- XP is awarded by mission completion only. Logging a workout or book alone earns no XP. Reversing spent earnings can produce a negative balance. Achievement titles and record comparisons are limited. Level 100 plus a completed portfolio mission unlocks SSS. No protection against deliberate self-report manipulation.
+- Profile and career entries are editable starting assumptions. Grade simulations use current CGPA, prior and remaining credits separately from entered subject averages. The Instagram goal uses latest edited published follower count and summed published views. Strength estimates use entered resistance plus the optional bodyweight contribution.
+- Shared editors provide basic manual tracking. Vision images are local. Notes store raw Markdown. No automatic grammar correction, speech evaluation, fully normalized exercise library, interactive prerequisite graph or historical self-comparison yet.
+- Import validation checks backup format, identities and selected field types, not every semantic relationship. Only restore trusted personal files. There is no remote recovery. Compiled defaults and locally cached assets are outside the records erase operation.
+- The main React view remains large. Very long histories and high resolution attachments need profiling. A full keyboard, assistive technology and every-control audit remains open.
